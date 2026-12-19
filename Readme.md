@@ -24,9 +24,9 @@ Also check out other showcases
 
 - **Photos:** [Photos.BeyondMeBtw.com](https://photos.beyondmebtw.com)
 
-<img src="https://content.beyondmebtw.com/assets/projects/bmb/hom.webp" alt="Home page">
-The Current Home Page
+### The Current Home Page
 
+<img src="https://content.beyondmebtw.com/assets/projects/bmb/ho.webp" alt="Home page">
 
 ## Changelog:
 
